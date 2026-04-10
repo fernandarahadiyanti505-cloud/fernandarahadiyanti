@@ -1,0 +1,26 @@
+.nim-boxes {
+    display: flex;
+    gap: 2px;
+}
+.box {
+    width: 40px;
+    height: 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+.box.red { background: #ff0000; }
+.box.yellow { background: #ffcc00; color:black; }
+.box.gray { background: #cccccc; color:black; }
+.box.cyan { background: #00cccc; color:black; }
+.box.brown { background: #996633; }
+.box.purple { background: #9933cc; }
+.box.pink { background: #ff66cc; }
+.box.orange { background: #ff9933; }
+.box.green { background: #339966; }
+.box.blue { background: #3366cc; }
+.box.darkgray {background: #666666; }
+.box.dark { background: #333333; }
